@@ -27,7 +27,7 @@ namespace HHG.Inventory.Runtime
         private Lazy<RectTransform> _rectTransform = new Lazy<RectTransform>();
         private RectTransform rectTransform => _rectTransform.FromComponent(this);
         private List<UIInventorySlot> slots = new List<UIInventorySlot>();
-        private Lazy<IRefreshable<IInventory>> _refreshables = new Lazy<IRefreshable<IInventory>>();
+        private LazyArray<IRefreshable<IInventory>> _refreshables = new LazyArray<IRefreshable<IInventory>>();
         private IRefreshable<IInventory>[] refreshables => _refreshables.FromComponentsInChildren(this);
         private bool isVisible;
 
