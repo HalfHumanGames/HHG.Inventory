@@ -18,6 +18,7 @@
     "url": "https://github.com/HalfHumanGames"
   },
   "dependencies": {
-    "com.halfhumangames.common": "1.0.1"
+    "com.halfhumangames.common": "1.0.1",
+    "com.halfhumangames.ui": "1.0.1"
   }
 }

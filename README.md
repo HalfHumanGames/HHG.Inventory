@@ -10,6 +10,7 @@ https://github.com/HalfHumanGames/HHG.Inventory.git
 
 Install these first, the same way (Unity can't resolve git dependencies of git packages):
 - `https://github.com/HalfHumanGames/HHG.Common.git`
+- `https://github.com/HalfHumanGames/HHG.UI.git`
 
 ## Assemblies
 | Assembly | Loaded when |
